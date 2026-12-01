@@ -3,7 +3,7 @@
 キャプチャカードにつないだノートPCやゲーム機の画面を、Windows PC に遅れの少ない全画面で映すアプリです。
 映像元の機器には何も入れません。つなぐだけです。
 
-**ダウンロード：[Releases](../../releases/latest) の `CaptureProjector-0.2.2.zip`**（テスト版・Windows 10 / 11）
+**ダウンロード：[Releases](../../releases/latest) の `CaptureProjector-0.2.3.zip`**（テスト版・Windows 10 / 11）
 
 > **スマート アプリ コントロール（Smart App Control）がオンの PC では、今のテスト版は動きません。**
 > 電子署名をしていないため、Windows が実行を止めます（「アプリケーション制御ポリシーによってこのファイルがブロックされました」と出ます）。

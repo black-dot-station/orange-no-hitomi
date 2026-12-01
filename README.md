@@ -90,3 +90,8 @@
 - Haas-ja-v1.0-dialogue（DeNA / Third Intelligence、Apache License 2.0）と、その ONNX 変換（tyapa、Apache License 2.0）
 - Transformers.js（Hugging Face、Apache License 2.0）
 - ONNX Runtime Web（Microsoft、MIT License）
+
+## 著作権
+
+© 2026 black-dot-station。このアプリの著作権は black-dot-station にあります。
+使うのは自由ですが、無断での再配布、改変したものの配布、販売はお断りします。

@@ -3,9 +3,11 @@
 キャプチャカードにつないだノートPCやゲーム機の画面を、Windows PC に遅れの少ない全画面で映すアプリです。
 映像元の機器には何も入れません。つなぐだけです。
 
-**ダウンロード：[Releases](../../releases/latest) の `CaptureProjector-0.3.3.1.zip`**（テスト版・Windows 10 / 11）
+**ダウンロード：[Releases](../../releases/latest) の `CaptureProjector-0.3.3.2.zip`**（テスト版・Windows 10 / 11）
 
-Google Chrome が入っていない（Microsoft Edge だけの）PC は、**Edge 対応の β 版 [0.3.4.1](../../releases/tag/v0.3.4.1) の `CaptureProjector-0.3.4.1.zip`** を使ってください。
+Google Chrome が入っていない（Microsoft Edge だけの）PC は、**Edge 対応の β 版 [0.3.4.2](../../releases/tag/v0.3.4.2) の `CaptureProjector-0.3.4.2.zip`** を使ってください。
+
+**English:** the screens can be shown in English with the [English pack](../../releases/tag/en-pack-1.0) (0.3.3.2 / 0.3.4.2 β or later). 英語で使うときは、[English pack](../../releases/tag/en-pack-1.0) の `en.json` を入れます（下の「英語で使う」）。
 
 > **0.3.0 から、映像元のマウスを動かすと自動で切り替わる機能はやめました。** 動画を流しているときなどに反応しなかったり、勝手に切り替わったりすることがあったためです。
 > 代わりに、メインの画面の右下に出る小窓で切り替えます。
@@ -63,11 +65,20 @@ Google Chrome が入っていない（Microsoft Edge だけの）PC は、**Edge
 | `Esc` | メイン画面に戻る（「PIP復帰」が出ている間） |
 | `Ctrl` + `Win` + `←` `→` | デスクトップの切り替え |
 
+## 英語で使う（English pack）
+
+1. [English pack](../../releases/tag/en-pack-1.0) の `CaptureProjector-English-pack-1.0.zip` をダウンロード
+2. 中の `en.json` を「ユーザーフォルダ\CaptureProjector\lang」に置く（`lang` フォルダがなければ作る）
+3. アプリを起動し直す（起動中なら、録画していないときに映像の画面で `F5`）
+
+設定に「表示言語 / Language」が出て、自動・日本語・English から選べます（「自動」は Windows の表示言語に合わせます）。
+元に戻すには、設定で「日本語」を選ぶか、`en.json` を消してください。アプリそのものは変わりません。
+
 ## 動作環境
 
 - Windows 10 / 11
 - USB キャプチャカード（Windows でカメラとして見えるもの）
-- Google Chrome（0.3.3.1）。Chrome が入っていない PC は Microsoft Edge（0.3.4.1 β）
+- Google Chrome（0.3.3.2）。Chrome が入っていない PC は Microsoft Edge（0.3.4.2 β）
 - AV1 録画：対応した GPU（NVIDIA RTX 40 以降、Intel Arc、AMD RX 7000 以降など）。ない場合は H.264 などで録画します
 - 字幕：WebGPU が使える GPU
 

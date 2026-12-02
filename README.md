@@ -3,9 +3,9 @@
 キャプチャカードにつないだノートPCやゲーム機の画面を、Windows PC に遅れの少ない全画面で映すアプリです。
 映像元の機器には何も入れません。つなぐだけです。
 
-**ダウンロード：[Releases](../../releases/latest) の `CaptureProjector-0.3.3.zip`**（テスト版・Windows 10 / 11）
+**ダウンロード：[Releases](../../releases/latest) の `CaptureProjector-0.3.3.1.zip`**（テスト版・Windows 10 / 11）
 
-Google Chrome が入っていない（Microsoft Edge だけの）PC は、**Edge 対応の β 版 [0.3.4](../../releases/tag/v0.3.4) の `CaptureProjector-0.3.4.zip`** を使ってください。
+Google Chrome が入っていない（Microsoft Edge だけの）PC は、**Edge 対応の β 版 [0.3.4.1](../../releases/tag/v0.3.4.1) の `CaptureProjector-0.3.4.1.zip`** を使ってください。
 
 > **0.3.0 から、映像元のマウスを動かすと自動で切り替わる機能はやめました。** 動画を流しているときなどに反応しなかったり、勝手に切り替わったりすることがあったためです。
 > 代わりに、メインの画面の右下に出る小窓で切り替えます。
@@ -67,7 +67,7 @@ Google Chrome が入っていない（Microsoft Edge だけの）PC は、**Edge
 
 - Windows 10 / 11
 - USB キャプチャカード（Windows でカメラとして見えるもの）
-- Google Chrome（0.3.3）。Chrome が入っていない PC は Microsoft Edge（0.3.4 β）
+- Google Chrome（0.3.3.1）。Chrome が入っていない PC は Microsoft Edge（0.3.4.1 β）
 - AV1 録画：対応した GPU（NVIDIA RTX 40 以降、Intel Arc、AMD RX 7000 以降など）。ない場合は H.264 などで録画します
 - 字幕：WebGPU が使える GPU
 
